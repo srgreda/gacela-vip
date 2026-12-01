@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <pattern id="grid_GAC-PT-03" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="grad_GAC-PT-03" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo técnico oscuro -->
+  <rect width="800" height="1000" fill="url(#grad_GAC-PT-03)"/>
+  <rect width="800" height="1000" fill="url(#grid_GAC-PT-03)"/>
+
+  <!-- Borde estructural -->
+  <rect x="24" y="24" width="752" height="952" fill="none" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- Marcas de esquina técnicas -->
+  <path d="M 24 50 L 50 50 L 50 24" fill="none" stroke="#444444" stroke-width="2"/>
+  <path d="M 776 50 L 750 50 L 750 24" fill="none" stroke="#444444" stroke-width="2"/>
+  <path d="M 24 950 L 50 950 L 50 976" fill="none" stroke="#444444" stroke-width="2"/>
+  <path d="M 776 950 L 750 950 L 750 976" fill="none" stroke="#444444" stroke-width="2"/>
+
+  <!-- Encabezado técnico -->
+  <text x="50" y="70" fill="#666666" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="3">GACELA ARCHIVE // DROP TEMPLATE</text>
+  <text x="750" y="70" text-anchor="end" fill="#555555" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="2">GAC-PT-03</text>
+  <line x1="50" y1="85" x2="750" y2="85" stroke="#222222" stroke-width="1"/>
+
+  <!-- Área central para foto con recuadro punteado -->
+  <rect x="70" y="120" width="660" height="660" rx="6" fill="#0d0d0d" stroke="#2e2e2e" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <!-- Icono de silueta de prenda -->
+  <g transform="translate(0, -30)">
+    
+    <path d="M335 340 L465 340 L480 670 L425 670 L400 470 L375 670 L320 670 Z" fill="none" stroke="#666666" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="315" y="470" width="25" height="55" rx="3" fill="none" stroke="#555" stroke-width="3"/>
+    <rect x="460" y="470" width="25" height="55" rx="3" fill="none" stroke="#555" stroke-width="3"/>
+    <line x1="335" y1="365" x2="465" y2="365" stroke="#555" stroke-width="3"/>
+  
+  </g>
+
+  <!-- Badge de Plantilla -->
+  <rect x="275" y="690" width="250" height="34" rx="4" fill="#1b1b1b" stroke="#383838" stroke-width="1.2"/>
+  <text x="400" y="712" text-anchor="middle" fill="#ffffff" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="11" font-weight="800" letter-spacing="2">PLANTILLA DE DROP</text>
+
+  <!-- Pie con datos de la prenda e instrucciones claras -->
+  <text x="400" y="830" text-anchor="middle" fill="#888888" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="4">PANTALONES</text>
+  <text x="400" y="865" text-anchor="middle" fill="#f0f0f0" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="22" font-weight="800" letter-spacing="0.5">Pantalón Wide-Leg "Pliegues"</text>
+
+  <rect x="160" y="895" width="480" height="36" rx="18" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="400" y="918" text-anchor="middle" fill="#8f8f8f" font-family="Inter, sans-serif" font-size="12" font-weight="500">Coloca tu foto manual en: <tspan fill="#ffffff" font-weight="700">assets/images/drops/plantilla-pantalon-pliegues.jpg</tspan></text>
+</svg>
